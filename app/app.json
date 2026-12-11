@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "BBC",
+    "slug": "bbc-beyond-business-community",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "platforms": ["android"],
+    "splash": { "image": "./assets/icon.png", "resizeMode": "contain", "backgroundColor": "#FFFFFF" },
+    "android": {
+      "package": "com.balsam.bbc",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#FFFFFF" }
+    },
+    "plugins": ["expo-image-picker"]
+  }
+}
